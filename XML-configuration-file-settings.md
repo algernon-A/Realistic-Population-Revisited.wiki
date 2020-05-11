@@ -36,19 +36,21 @@ lvl_0, lvl_1, lvl_2 and lvl_3 (uneducated, educated, well educated, highly educa
 The child elements of bonusHouseHold contain the name of the asset and the value of the override. This override will always set the total number of households to this value. Example:
 * <meshName value="1">asset name</meshName>
 
+### printResNames
+This option is to add buildings not in the bonus segment with a value of 0.
 
-printResNames - This option is to add buildings not in the bonus segment with a value of 0
-mergeResNames - Setting this option to true will enable all future bonus household updates. It will not over ride any user added buildings.
+### mergeResNames
+Setting this option to true will enable all future bonus household updates. It will not over ride any user added buildings.
 
 ## Override workers
 Same as override households.
 
-### What these values would affect
+### What household and workplace values affect
 Traffic (especially commercial buildings where large buildings will draw more people towards it)
-Demand (via population numbers. But no detrimental effect)
+Demand (via population numbers. But no detrimental effect).
 
-### What these values should not affect
-Production (except for offices)
+### What household and workplace value changes do not affect
+Production (except for offices).
 
 # Consumption
 
@@ -56,11 +58,8 @@ The power, water, sewage, garbage and wealth (income) values in the XML are mult
 
 Wealth will affect how much income will be received from those buildings. This value is supplemented by the land value of the building.
 
-# Visitors
-The value of visitors is for commercial only and is measured in one hundredths of a person per land cell.
-
-What these values would affect
-Customer count for a building and the pull of customers to the shops. 
+### Visitors
+The value of visitors is for commercial only, and is measured in one hundredths of a person per land cell.  This sets the customer count for a building and the pull of customers to the shops. 
 
 # Production
 
@@ -68,14 +67,12 @@ The value of production for industry is measured in one hundredths of a producti
 
 For offices, this is the number of employees required to make one production unit.
 
-What these values would affect
-Depletion of non renewable resources (oil, ore)
-Comsumption values for the building producing resources (all except commercial)
+### What the production values affect
+* Depletion of non renewable resources (oil, ore).
+* Comsumption values for the building producing resources (all except commercial).
 
 # Pollution
 
 The noise and ground values in the XML are multiplied by the number of households, or production units for the building.
 
 Residential and commercial do not have ground pollution.
-
-I do not anticipate any other flow on effects than what is obvious. 
