@@ -1,7 +1,7 @@
 Realistic Population Revisited currently uses [Harmony 1.2.0.1](https://github.com/pardeike/Harmony) to deploy the following patches:
 # BuildingAI
 ### BuildingAI.EnsureCitizenUnits
-ushort buildingID, ref Building data, int homeCount, int workCount, int visitCount, int studentCount
+_ushort buildingID, ref Building data, int homeCount, int workCount, int visitCount, int studentCount_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
