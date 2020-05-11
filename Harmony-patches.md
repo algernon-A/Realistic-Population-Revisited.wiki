@@ -9,38 +9,38 @@ It is always applied when the mod is running and aligns building capacities with
 
 # CommonBuildingAI
 ### CommonBuildingAI.HandleCrime
-ushort buildingID, ref Building data, int crimeAccumulation, int citizenCount
+_ushort buildingID, ref Building data, int crimeAccumulation, int citizenCount_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's crime accumultion settings.
 # CommercialBuildingAI
 ### CommercialBuildingAI.CalculateWorkplaceCount
-ItemClass.Level level, Randomizer r, int width, int length, out int level0, out int level1, out int level2, out int level3
+_ItemClass.Level level, Randomizer r, int width, int length, out int level0, out int level1, out int level2, out int level3_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's workplace settings.
 ### CommercialBuildingAI.GetConsumptionRates
-ItemClass.Level level, Randomizer r, int productionRate, out int electricityConsumption, out int waterConsumption, out int sewageAccumulation, out int garbageAccumulation, out int incomeAccumulation, out int mailAccumulation
+_ItemClass.Level level, Randomizer r, int productionRate, out int electricityConsumption, out int waterConsumption, out int sewageAccumulation, out int garbageAccumulation, out int incomeAccumulation, out int mailAccumulation_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's consumption settings.
 ### CommercialBuildingAI.GetPollutionRates
-ItemClass.Level level, int productionRate, DistrictPolicies.CityPlanning cityPlanningPolicies, out int groundPollution, out int noisePollution
+_ItemClass.Level level, int productionRate, DistrictPolicies.CityPlanning cityPlanningPolicies, out int groundPollution, out int noisePollution_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's pollution settings.
 ### CommercialBuildingAI.CalculateVisitplaceCount
-ItemClass.Level level, Randomizer r, int width, int length
+_ItemClass.Level level, Randomizer r, int width, int length_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's visitplace settings.
 ### CommercialBuildingAI.CalculateProductionCapacity
-ItemClass.Level level, Randomizer r, int width, int length
+_ItemClass.Level level, Randomizer r, int width, int length_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
