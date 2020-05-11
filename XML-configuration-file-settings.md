@@ -3,34 +3,38 @@ This page describes the settings in the WG_RealisticCity.xml file and what they 
 The game will auto-generate a replacement settings file (with the mod default settings) if this file is missing or damaged. If you want to reset to the defaults, simply delete the file.
 
 # Population
+### Floor space
 Firstly, the total floor space for a building (approximately shown as the scaffolding during construction) is calculated as:
 * floor space = (building width) x (building length) x (floor(building height divided by level_height) plus ground_mult)
 However, if the calc variable is set to "plot", this changes the floor space calculation to:
 * floor space = (width in cells) x (length in cells) x 64 (each cell is 8m by 8m) x (floor(building height divided by level_height) plus ground_mult)
 
-* The number of households in a residential buildings is calculated as: 
-number of household = floor space / (space_pp x 5)
+### Households
+The number of households in a residential buildings is calculated as: 
+* number of household = floor space / (space_pp x 5)
+A minumum number is applied to this calculation:
+* 1 for low density
+* For high density, the minimum is the higher of 2 or 90% of the number of floors
 
-Then the minimum of 2, 90% of the number of floors calculated or the above number is taken for high density, or a minimum of 1 for low density
+### Workplaces
+The total number of workplaces in an employment building is calculated as:
+* total number of workers = floor space / space_pp
 
-* The total number of workers for a building of employment.
-total number of workers = floor space / space_pp
+For workplace buildings, the ground_mult variable adds a constant number of floors (on top of the calculation involving level_height) to a building type.
 
-* ground_mult is to add a constant number of floors (on top of the calculation involving level_height) to a building type. This is valid only for non residential buildings.
+### Strict capacity
+strictCapacity at the population root node enables forcing people out of their homes or workplaces if the building volume is reduced after levelling up. Default is **true**.
 
-* strictCapacity at the population root node enables forcing people out of their homes or workplaces if the building volume is reduced after levelling up. Default is true.
+### Bounds checking
+Attempts to set space_pp or level_height to less than 1 will cause them to be set to 100 and 10 respectively. Setting ground_mult to less than 0 will result in a value of 0 being used.
 
-Attempts to set space_pp or level_height to 0, or negative numbers will cause them to be set to 100 and 10 respectively. Setting ground_mult to less than 0 will result in a value of 0 being used.
-
-Employment (workers) are then broken down proportionally by education level.
+### Employment breakdown
+Total workplaces is broken down proportionally by education level.
 lvl_0, lvl_1, lvl_2 and lvl_3 (uneducated, educated, well educated, highly educated)
 
 ## Override households
-The child elements of bonusHouseHold contain the name of the asset and the value of the override. This override will always set the total number of households to this value. An example is below.
-
-<meshName value="1">asset name</meshName>
-
-To find out the mesh name of a building, you can either use the developerUI, or use Building Themes and open up it's XML file after activating the assets and exit from a city.
+The child elements of bonusHouseHold contain the name of the asset and the value of the override. This override will always set the total number of households to this value. Example:
+* <meshName value="1">asset name</meshName>
 
 
 printResNames - This option is to add buildings not in the bonus segment with a value of 0
