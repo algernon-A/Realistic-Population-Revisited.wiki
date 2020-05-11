@@ -26,7 +26,7 @@ Attempts to set space_pp or level_height to 0, or negative numbers will cause th
 Employment (workers) are then broken down proportionally by education level.
 lvl_0, lvl_1, lvl_2 and lvl_3 (uneducated, educated, well educated, highly educated)
 
-Override households
+## Override households
 The child elements of bonusHouseHold contain the name of the asset and the value of the override. This override will always set the total number of households to this value. An example is below.
 
 <meshName value="1">asset name</meshName>
@@ -37,31 +37,29 @@ To find out the mesh name of a building, you can either use the developerUI, or 
 printResNames - This option is to add buildings not in the bonus segment with a value of 0
 mergeResNames - Setting this option to true will enable all future bonus household updates. It will not over ride any user added buildings.
 
-Override workers
+## Override workers
 Same as override households.
 
-What these values would affect
+### What these values would affect
 Traffic (especially commercial buildings where large buildings will draw more people towards it)
 Demand (via population numbers. But no detrimental effect)
 
-What these values should not affect
+### What these values should not affect
 Production (except for offices)
 
-Consumption
+# Consumption
 
 The power, water, sewage, garbage and wealth (income) values in the XML are multiplied by the number of households, or production units for the building.
 
 Wealth will affect how much income will be received from those buildings. This value is supplemented by the land value of the building.
 
-I do not anticipate any other flow on effects than what is obvious. 
-
-Visitors
+# Visitors
 The value of visitors is for commercial only and is measured in one hundredths of a person per land cell.
 
 What these values would affect
 Customer count for a building and the pull of customers to the shops. 
 
-Production
+# Production
 
 The value of production for industry is measured in one hundredths of a production unit per land cell. This will affect extraction and deleption of non renewable resources, where the default value of the game is 100.
 
@@ -71,7 +69,7 @@ What these values would affect
 Depletion of non renewable resources (oil, ore)
 Comsumption values for the building producing resources (all except commercial)
 
-Pollution
+# Pollution
 
 The noise and ground values in the XML are multiplied by the number of households, or production units for the building.
 
