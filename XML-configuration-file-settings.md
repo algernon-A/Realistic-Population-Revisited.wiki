@@ -2,6 +2,8 @@ This page describes the settings in the WG_RealisticCity.xml file and what they 
 
 The game will auto-generate a replacement settings file (with the mod default settings) if this file is missing or damaged. If you want to reset to the defaults, simply delete the file.
 
+The location and other information about the file can be found in the [configuration files](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Configuration-files) page.
+
 # Population
 ### Floor space
 Firstly, the total floor space for a building (approximately shown as the scaffolding during construction) is calculated as:
