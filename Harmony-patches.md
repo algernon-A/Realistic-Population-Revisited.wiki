@@ -60,6 +60,8 @@ This is a **Prefix** patch with standard priority that **preempts** the original
 
 It is always applied when the mod is running and implents the mod's workplace settings.
 
+
+
 ### IndustrialBuildingAI.GetPollutionRates
 _ItemClass.Level level, int productionRate, DistrictPolicies.CityPlanning cityPlanningPolicies, out int groundPollution, out int noisePollution_
 
@@ -68,6 +70,35 @@ This is a **Prefix** patch with standard priority that **preempts** the original
 It is always applied when the mod is running and implents the mod's pollution settings.
 
 ### IndustrialBuildingAI.CalculateProductionCapacity
+_ItemClass.Level level, Randomizer r, int width, int length_
+
+This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
+
+It is always applied when the mod is running and implents the mod's production capacity settings.
+
+# IndustrialExtractorAI
+### IndustrialExtractorAI.CalculateWorkplaceCount
+_ItemClass.Level level, Randomizer r, int width, int length, out int level0, out int level1, out int level2, out int level3_
+
+This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
+
+It is always applied when the mod is running and implents the mod's workplace settings.
+
+### IndustrialExtractorAI.GetConsumptionRates
+_ItemClass.Level level, Randomizer r, int productionRate, out int electricityConsumption, out int waterConsumption, out int sewageAccumulation, out int garbageAccumulation, out int incomeAccumulation, out int mailAccumulation_
+
+This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
+
+It is always applied when the mod is running and implents the mod's consumption settings.
+
+### IndustrialExtractorAI.GetPollutionRates
+_ItemClass.Level level, int productionRate, DistrictPolicies.CityPlanning cityPlanningPolicies, out int groundPollution, out int noisePollution_
+
+This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
+
+It is always applied when the mod is running and implents the mod's pollution settings.
+
+### IndustrialExtractorAI.CalculateProductionCapacity
 _ItemClass.Level level, Randomizer r, int width, int length_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
