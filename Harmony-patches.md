@@ -14,8 +14,6 @@ ushort buildingID, ref Building data, int crimeAccumulation, int citizenCount
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's crime accumultion settings.
-
-
 # CommercialBuildingAI
 ### CommercialBuildingAI.CalculateWorkplaceCount
 ItemClass.Level level, Randomizer r, int width, int length, out int level0, out int level1, out int level2, out int level3
@@ -23,15 +21,12 @@ ItemClass.Level level, Randomizer r, int width, int length, out int level0, out 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's workplace settings.
-
-
 ### CommercialBuildingAI.GetConsumptionRates
 ItemClass.Level level, Randomizer r, int productionRate, out int electricityConsumption, out int waterConsumption, out int sewageAccumulation, out int garbageAccumulation, out int incomeAccumulation, out int mailAccumulation
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implents the mod's consumption settings.
-
 ### CommercialBuildingAI.GetPollutionRates
 ItemClass.Level level, int productionRate, DistrictPolicies.CityPlanning cityPlanningPolicies, out int groundPollution, out int noisePollution
 
