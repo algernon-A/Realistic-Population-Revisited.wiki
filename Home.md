@@ -1,0 +1,14 @@
+This is the home page for the Realistic Population Revisited documentation wiki.
+
+Realistic Population Revisited is a mod for Cities: Skylines, and is published on the Steam Workshop at [https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082](https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082).
+
+### Modding info
+* This mod uses [Harmony 1.2.0.1](https://github.com/pardeike/Harmony) to apply [these Harmony patches](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Harmony-patches).
+
+### Mod background
+Realistic Population Revisited is the official continuation of Whitefang Greytail's (now deprecated) Realistic Population and Consumption mod (which has, for many years, been a staple mod of players looking for a more realistic simulation and gameplay experience).
+
+In turn turn, Realistic Population and Consumption started as a fork of Kundun's PopBalanceMod.
+
+### This wiki
+This wiki is currently under initial development.
