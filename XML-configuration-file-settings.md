@@ -5,11 +5,10 @@ The game will auto-generate a replacement settings file (with the mod default se
 # Population
 Firstly, the total floor space for a building (approximately shown as the scaffolding during construction) is calculated as:
 * floor space = (building width) x (building length) x (floor(building height divided by level_height) plus ground_mult)
+However, if the calc variable is set to "plot", this changes the floor space calculation to:
+* floor space = (width in cells) x (length in cells) x 64 (each cell is 8m by 8m) x (floor(building height divided by level_height) plus ground_mult)
 
-* calc set to "plot" changes the floor space calculation to ...
-floor space = (width in cells) x (length in cells) x 64 (each cell is 8m by 8m) x (floor(building height divided by level_height) plus ground_mult)
-
-* - The number of households in a residential buildings is calculated as: 
+* The number of households in a residential buildings is calculated as: 
 number of household = floor space / (space_pp x 5)
 
 Then the minimum of 2, 90% of the number of floors calculated or the above number is taken for high density, or a minimum of 1 for low density
