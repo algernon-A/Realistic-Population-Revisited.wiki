@@ -73,6 +73,6 @@ For offices, this is the number of employees required to make one production uni
 
 # Pollution
 
-The noise and ground values in the XML are multiplied by the number of households, or production units for the building.
+The noise and ground values in the XML are multiplied by the number of households (for residential buildings) or production units (for workplaces) for the building.
 
 Residential and commercial do not have ground pollution.
