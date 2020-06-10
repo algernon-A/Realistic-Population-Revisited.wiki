@@ -2,6 +2,9 @@ This is the home page for the Realistic Population Revisited documentation wiki.
 
 Realistic Population Revisited is a mod for Cities: Skylines, and is published on the Steam Workshop at [https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082](https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082).
 
+### User info
+* If you're coming from the vanilla game, you might see some [different demand patterns](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Impacts-on-demand) than you're used to.
+
 ### Modding info
 * This mod uses [Harmony 1.2.0.1](https://github.com/pardeike/Harmony) to apply [these Harmony patches](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Harmony-patches).
 
