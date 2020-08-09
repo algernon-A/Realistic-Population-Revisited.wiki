@@ -1,4 +1,4 @@
-The mod provides two main methods to adjust or override its calculations for buildigns.
+The mod provides two main methods to adjust or override its calculations for buildings.
 
 ### Manual override (per building type)
 The mod's calculations for the number of homes or workplaces can be manually overriden in the mod's building editor.
