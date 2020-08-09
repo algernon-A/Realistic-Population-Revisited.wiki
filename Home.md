@@ -3,7 +3,7 @@ This is the home page for the Realistic Population Revisited documentation wiki.
 Realistic Population Revisited is a mod for Cities: Skylines, and is published on the Steam Workshop at [https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082](https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082).
 
 ### User info
-* A quick introduction on how to [change or override the mod's calculations](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Adjusting-homes-workplaces).
+* A quick introduction on how to [change or override the mod's calculations](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Adjusting-homes-or-workplaces).
 * If you're coming from the vanilla game, you might see some [different demand patterns](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Impacts-on-demand) than you're used to.
 
 ### Modding info
