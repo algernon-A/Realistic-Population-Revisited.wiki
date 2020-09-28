@@ -4,7 +4,7 @@ To calculate the size of a building, Realistic Population 2 takes the physical b
 
 When calculating the floor area of the building, the number of floors for each segment is calculated separately, based on the recorded segment height and applying the floor height parameters of the active [calculation pack](Calculation-packs); the area of the current segment is then added to the total area of that floor (e.g. first, second, third, etc.) for that building.
 
-**Example:**
+### Example
 For simplicity, assume that our example building has only four segments.  Each segment is 64 square metres in size.
 
 Using the building height for each segment and the current calculation pack, segment 1 is calculated to have 3 floors, segments 2 and 3 are calculated to have 2 floors, and segment 4 only one floor.
