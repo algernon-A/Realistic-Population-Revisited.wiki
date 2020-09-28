@@ -1,4 +1,4 @@
-When determining the population of a building, Realistic Population 2 first calculates the shape and size of the building.  It then converts this information into population data using a calculation pack.
+When determining the population of a building, Realistic Population 2 first [calculates the shape and size](Building-size-and-floorspace-calculations) of the building.  It then converts this information into population data using a calculation pack.
 
 A calculation pack is a collection of values that tell Realistic Population 2 how to convert the building's size into population.  This is done in two steps, using figures provided by the calculation pack:
 1. The building's shape is converted into **floor area**, by using the **floor height data** provided by the calculation pack.
