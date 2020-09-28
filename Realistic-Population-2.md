@@ -2,7 +2,7 @@ Realistic Population 2 is the latest generation of the series of mods that began
 
 ### Key new features
 * A new algorithm that **more realistically calculates the true sizes of buildings and the amount of realistic floorspace for that building** and determines the population (households or workplaces, as appropriate) based on (configurable) real-world values.
-* Modifiable **[calculation packs](Realistic-Population-2---calculation-packs)**, settable for each type of building prefab, which apply calculations for different classes of building.  So, for example, you can easily change an industrial building's workplace calculations from 'light industry' to 'heavy factory' to 'high-bay warehousing' simply by changing a single drop-down menu selection.
+* Modifiable **[calculation packs](Calculation-packs)**, settable for each type of building prefab, which apply calculations for different classes of building.  So, for example, you can easily change an industrial building's workplace calculations from 'light industry' to 'heavy factory' to 'high-bay warehousing' simply by changing a single drop-down menu selection.
 * Optional calculations for **realistic school capacities** based on building size, again based on (configurable) real-world values.
 * Configurable **crime rates**.
 * **Pollution**, **noise**, **mail**, and **industrial production** values are also now all customizable.
