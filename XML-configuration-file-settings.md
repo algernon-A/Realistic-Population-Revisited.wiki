@@ -1,4 +1,4 @@
-**This page is for Realistic Population Revisited version 1.x.  It does not apply to Realistic Population 2.**
+**This page is for Realistic Population Revisited version 1.x.  It does not apply to Realistic Population 2 (except for when Realistic Population 2 is set to use legacy calculations).**
 
 This page describes the settings in the WG_RealisticCity.xml file and what they do. Any of these settings can be changed in your favourite XML or text editor.
 
