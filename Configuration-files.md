@@ -1,4 +1,4 @@
-**This page is for Realistic Population Revisited version 1.x.  It does not apply to Realistic Population 2**
+**This page is for Realistic Population Revisited version 1.x.  It does not apply to Realistic Population 2.**
 
 # Main XML configuration file (WG_RealisticCity.xml)
 Realistic Population Revisited currently (still) uses the same XML configuration file as the WG Realistic Population and Consumption mod.  It natively uses version 6 of the file format, but can still the earlier version 5.  This means that any existing WG Realistic Population and Consumption settings will be read automatically by Realistic Population Revisited without anything needing to be done by the user.
