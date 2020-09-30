@@ -1,3 +1,5 @@
+**This page is for Realistic Population Revisited version 1.4.3.  Realistic Population 2 has been updated to Harmony 2 and adds some patches not yet listed here.**
+
 Realistic Population Revisited currently uses [Harmony 1.2.0.1](https://github.com/pardeike/Harmony) to deploy the following patches:
 
 # BuildingAI
