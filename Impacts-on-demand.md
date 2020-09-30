@@ -2,6 +2,8 @@ A common observation by players used to the vanilla game who start using this mo
 
 This mod doesn't touch demand _directly_, but the more realistic simulation balance does mean that industrial demand will play out slightly differently than in the base game.  The mod (intentionally) gives quite a different balance and 'feel' to the game, and if you're used to playing vanilla it may take a little while to fully adapt.
 
+**Note:** Some other mods, most notably Real Time, *do* directly affect demand.  Obviously, the effects of those mods are outside the scope of this mod.
+
 ### Industrial demand
 "Industrial demand" in this game doesn't actually represent what people intuitively think it means, i.e. a genuine demand for industrial services. Instead, it's essential just a proxy for unemployment, so if your citizens are all taking up jobs elsewhere (commercial especially, but also service buildings) then there'll (quite naturally) be low industrial demand.
 
