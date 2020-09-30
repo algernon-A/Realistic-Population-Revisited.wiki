@@ -1,3 +1,5 @@
+**This page is for Realistic Population Revisited version 1.x.  It does not apply to Realistic Population 2.**
+
 This page describes the settings in the WG_RealisticCity.xml file and what they do. Any of these settings can be changed in your favourite XML or text editor.
 
 The game will auto-generate a replacement settings file (with the mod default settings) if this file is missing or damaged. If you want to reset to the defaults, simply delete the file.
