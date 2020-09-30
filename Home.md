@@ -1,5 +1,7 @@
 This is the home page for the Realistic Population Revisited documentation wiki.
 
+**NOTE: This is the homepage for Realistic Population Revisited versions 1.x.  For Realistic Population 2 (currently in testing), [go here](Realistic-Population-2)**
+
 Realistic Population Revisited is a mod for Cities: Skylines, and is published on the Steam Workshop at [https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082](https://steamcommunity.com/sharedfiles/filedetails/?id=2025147082).
 
 ### User info
