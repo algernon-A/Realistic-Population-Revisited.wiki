@@ -10,6 +10,6 @@ For simplicity, assume that our example building has only four segments.  Each s
 Using the building height for each segment and the current calculation pack, segment 1 is calculated to have 3 floors, segments 2 and 3 are calculated to have 2 floors, and segment 4 only one floor.
 
 In this case, the total floor area for this example building will be calculated as follows:
-* 1st floor: 256m2 (4 segments)
-* 2nd floor: 192m2 (3 segments)
-* 3rd floor: 64m2 (1 segment)
+* 1st floor: 256m<sup>2</sup> (4 segments)
+* 2nd floor: 192m<sup>2</sup> (3 segments)
+* 3rd floor: 64m<sup>2</sup> (1 segment)
