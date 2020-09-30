@@ -1,0 +1,16 @@
+In addition to building populations, Realistic Population 2 also changes building consumption and production rates to more realistic values.  All of these values are configurable via the 'Consumption' tab of the options panel.
+
+The following values are changeable and editable independently for each building service:
+* Electricity consumption
+* Water consumption
+* Garbage production
+* Sewage production
+* Pollution (ground pollution)
+* Noise (noise pollution)
+* Mail generation
+* Production rates for goods (for industry buildings) and business services (for offices)
+* Wealth (for calculating city tax revenue)
+
+Figures provided are per-household for residential buildings, or per-worker for all other buildings.
+
+![Consumption panel options panel screenshot](images/Consumption.png)
