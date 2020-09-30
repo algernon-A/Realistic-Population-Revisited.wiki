@@ -6,4 +6,5 @@ Realistic Population 2 is the latest generation of the series of mods that began
 * Optional calculations for **realistic school capacities** based on building size, again based on (configurable) real-world values.
 * Configurable **crime rates**.
 * **Pollution**, **noise**, **mail**, and **industrial/office production** values are also now [all customizable](Consumption-and-production).
+* The [legacy calculation method](Legacy-calculations) is still available for backwards-compatibility.
 
