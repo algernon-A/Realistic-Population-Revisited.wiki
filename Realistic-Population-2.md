@@ -5,5 +5,5 @@ Realistic Population 2 is the latest generation of the series of mods that began
 * Modifiable **[calculation packs](Calculation-packs)**, settable for each building prefab (and with [customizable default selections](Default-calculation-packs)), which apply calculations for different classes of building.  So, for example, you can easily change an industrial building's workplace calculations from 'light industry' to 'heavy factory' to 'high-bay warehousing' simply by changing a single drop-down menu selection.
 * Optional calculations for **realistic school capacities** based on building size, again based on (configurable) real-world values.
 * Configurable **crime rates**.
-* **Pollution**, **noise**, **mail**, and **industrial production** values are also now all customizable.
+* **Pollution**, **noise**, **mail**, and **industrial production** values are also now [all customizable](Consumption-and-production).
 
