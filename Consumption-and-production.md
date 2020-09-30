@@ -1,3 +1,5 @@
+**This page is for Realistic Population 2, currently in testing.  It does not apply to Realistic Population Revisited versions 1.x**
+
 In addition to building populations, Realistic Population 2 also changes building consumption and production rates to more realistic values.  All of these values are configurable via the 'Consumption' tab of the options panel.
 
 The following values are changeable and editable independently for each building service:
