@@ -1,3 +1,5 @@
+Floor calculation packs provide the parameters that Realistic Population 2 uses to calculate the floorspace of a building prior to calculating its population (households, workplaces, or students) using a [population calculation pack](Population-calculation-packs).
+
 ### Floor height calculations
 A calculation pack provides four figures that are used to calculate floor space:
 1. **First floor minimum**: This is the *minimum* height that a building section must be to be counted as having at least one floor; any section of the building with a height below this value will *not* be counted as part of the building for the purposes of determining population.  This is typically used to exclude outdoor areas such as pavement, carparks, or balconies that might be part of the building model but should not be counted as internal floor area.  Conversely, it could also be used to *include* such areas for specific cases (e.g. for an outdoor entertainment area).
