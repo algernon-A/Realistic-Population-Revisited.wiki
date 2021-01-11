@@ -16,6 +16,8 @@ Commercial demand in the game basically increases linearly with population, so d
 
 Again, note the changed capacities and balance with this mod - as with industry, you'll typically need fewer commercial buildings for a given population than in the vanilla game, and individual buildings will tend to 'soak up' more commercial demand than you might be used to.
 
+Note also that even the base game's commercial demand is not well-balanced, and it's generally good to have the commercial demand bar around 50% full most of the time.  **DON'T** try to have the commercial demand bar fully empty; you'll just end up building more commercial buildings than your city can handle.
+
 ### General advice for new players
 Take it steadily, and monitor your unemployment. Don't rely solely on the demand bar to tell you what's going on - periodically check your employment levels to gain a better understanding of where your city's true balance is.
 
@@ -23,7 +25,7 @@ Before building more workplaces (especially offices or industrial areas), check 
 
 Don't try to boost industry or commercial growth until you're sure that you have the population to support it (your unemployment rate is a good guide here - if your unemployment rate is low, then any new employment building is going to struggle to find enough workers).
 
-If commercial demand is high and your existing commercial buildings don't have large numbers of unfilled jobs, then concentrate on adding more commercial buildings to your city before expanding your industry or offices.
+If commercial demand is high and your existing commercial buildings don't have large numbers of unfilled jobs, then concentrate on adding more commercial buildings to your city before expanding your industry or offices.  However, remember: don't add any more commercial buildings once your commercial demand drops below 50%!
 
 If unemployment is low, but you still have low residential demand, then ading/improving services, especially beautification/entertainment, can help boost residential demand more.
 
