@@ -4,7 +4,7 @@ Realistic Population 2 bases its calculation of realistic population values base
 
 To calculate the size of a building, Realistic Population 2 takes the physical building model (NOT the lot size), and divides it into 256 segments (in a 16x16 grid).  For each segment, the maximum building height (in metres) for that segment is recorded, along with the area (in square metres) of that segment.
 
-When calculating the floor area of the building, the number of floors for each segment is calculated separately, based on the recorded segment height and applying the floor height parameters of the active [calculation pack](Calculation-packs); the area of the current segment is then added to the total area of that floor (e.g. first, second, third, etc.) for that building.
+When calculating the floor area of the building, the number of floors for each segment is calculated separately, based on the recorded segment height and applying the floor height parameters of the active [floor calculation pack](Floor-calculation-packs); the area of the current segment is then added to the total area of that floor (e.g. first, second, third, etc.) for that building.
 
 ### Example
 For simplicity, assume that our example building has only four segments.  Each segment is 64 square metres in size.
