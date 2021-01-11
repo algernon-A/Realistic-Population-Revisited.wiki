@@ -4,7 +4,7 @@ When determining the population of a building, Realistic Population 2 does two s
 1.  The physical size of the building's model is used to to [calculate the building's floorspace](Building-size-and-floorspace-calculations).
 1.  This floorspace is then used to assign a population (households, workplaces, or students).
 
-The calculations used for each of those steps (floorspace and population) are determined by **calculation packs**, which are collections of values that tell Realistic Population 2 how to calculate these figures.
+The calculations used for each of those steps (floorspace and population) are determined by **calculation packs**, which are collections of values that tell Realistic Population 2 how to calculate these figures.  Floorspace calculations are performed by **[floor calculation packs](Floor-calculation-packs)**, and population calculations (based on that floorspace) are performed by **[population calculation packs](Population-calculation-packs)**
 
 Realistic Population 2 comes with a number of inbuilt calculation packs.  Additional calculation packs can be created and edited through the mod's options panel.  The [default calculation pack](Default-calculation-packs) for each service type can also be set in the options panel, and specific calculation packs can also be assigned to each different building asset through the building settings editor.
 
