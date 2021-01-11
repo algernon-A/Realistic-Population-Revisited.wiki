@@ -1,4 +1,4 @@
-Population calculation packs provide the parameters that Realistic Population 2 uses to assign a population (households, workplaces, or students) to a building, once that building's floor area has been calculated (using a floor calculation pack).
+Population calculation packs provide the parameters that Realistic Population 2 uses to assign a population (households, workplaces, or students) to a building, once that building's floor area has been calculated (using a [floor calculation pack)](Population-calculation-packs).
 
 ### Empty building area
 A optional parameter that provides for the option of 'empty space', which represents any building floorspace that is ignored for the purposes of calculating population; this option makes it easier to implement real-world densities according to many publicly-available figures (for example, documents might described area per worker as something along the lines of '350m<sup>2</sup>plus 8.3m<sup>2</sup> per worker').
