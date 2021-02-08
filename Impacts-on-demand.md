@@ -23,6 +23,8 @@ Again, note the changed capacities and balance with this mod - as with industry,
 
 Note also that even the base game's commercial demand is not well-balanced, and it's generally good to have the commercial demand bar around 50% full most of the time.  **DON'T** try to have the commercial demand bar fully empty; you'll just end up building more commercial buildings than your city can handle.
 
+**Note that the issue of the game displaying commercial demand well above what the city can actually handle is a base-game issue**, and not something introduced by this mod (although the changed commercial capacities implemented by this mod can certainly magnify the issues).
+
 ### General advice for new players
 Take it steadily, and monitor your unemployment. Don't rely solely on the demand bar to tell you what's going on - periodically check your employment levels to gain a better understanding of where your city's true balance is.
 
