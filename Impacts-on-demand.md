@@ -1,8 +1,13 @@
-A common observation by players used to the vanilla game who start using this mod is that they see different demand patterns (particularly lower industrial demand) than they're used to.
+A common observation by players used to the vanilla game who start using this mod is that they see different demand patterns (particularly lower industrial and commercial demand) than they're used to.
 
 This mod doesn't touch demand _directly_, but the more realistic simulation balance does mean that industrial demand will play out slightly differently than in the base game.  The mod (intentionally) gives quite a different balance and 'feel' to the game, and if you're used to playing vanilla it may take a little while to fully adapt.
 
 **Note:** Some other mods, most notably Real Time, *do* directly affect demand.  Obviously, the effects of those mods are outside the scope of this mod.
+
+### Helpful guides on solving low demand
+[This guide by perafilozof](https://forum.paradoxplaza.com/forum/threads/fix-for-low-or-no-rci-zone-demand-residential-commercial-industry.1441373/) on the Paradox forums;
+[Youtube version](https://www.youtube.com/watch?v=yPH3ptqHVAo) of the above; and
+[This guide on Reddit](https://www.reddit.com/r/CitiesSkylines/comments/jqa6dz/guide_on_how_to_fix_low_or_no_rci_zone_demand/]) by u/spector.
 
 ### Industrial demand
 "Industrial demand" in this game doesn't actually represent what people intuitively think it means, i.e. a genuine demand for industrial services. Instead, it's essential just a proxy for unemployment, so if your citizens are all taking up jobs elsewhere (commercial especially, but also service buildings) then there'll (quite naturally) be low industrial demand.
