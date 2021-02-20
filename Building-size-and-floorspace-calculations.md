@@ -27,7 +27,7 @@ We then work up to the next floor - this floor is the same size and shape as the
 
 However, when we reach the 12th floor, there is a change - we are now close to the roof of the building for some segments.  For example, Segment 8 is 35m high. We have already allocated 11 floors to it, or a total of 33 metres of allocated height (3 meters per floor x 11 floors).  After this allocation, only 2 meters are left above the previous floor - NOT ENOUGH TO PROVIDE THE NEXT FLOOR!  So, segment 8's floorspace allocation stops at the 11th floor.
 
-In fact, only segments 1, 2, 6, 7, 11, 12, 16 and 17 extend to the 12th floor and beyond.  From now on, the floors are calculated with these numbers:
+In fact, only segments 1, 2, 6, 7, 11, 12, 16 and 17 extend to the 12th floor and beyond.  From now on, the floors are calculated with these ares per segment:
 
 ```
 10,20,0,0,0
