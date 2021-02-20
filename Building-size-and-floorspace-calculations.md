@@ -5,7 +5,7 @@ Realistic Population 2 bases its calculation of realistic population values base
 To calculate the size of a building, Realistic Population 2 takes the footprint of the physical building model, and divides it into 256 segments (in a 16x16 grid).  It then calculates the maximum height of the building (in metres) within each segment, and then works out how many building floors (stories) will fit into that height.  Finally, the mod then allocates floors within the building, starting from the base up; each floor's area is the sum of the areas of all the segments whose maximum heights can accomodate that floor level.
 
 ### Example
-![Default calculation pack selection options panel screenshot](images/Segmentation.png)
+![Building segmentation example](images/Segmentation.png)
 Our sample building is an irregular shape, 170m wide and 85m deep (note that this is for explanation and is much larger than most buildings in the game, and indeed in real life).  The mod first segments it into 256 segments, each approximately 10.6m x 5.3m with an area of 56m<sup>2</sup>.  In this building, the floor height is a constant 3 meters (each floor is 3m above the level of the previous floor).
 
 The mod then calculates the maximum building height for each segment, calculated on the building model shape and size.  Let's assume that our example building has a calculated height of:
