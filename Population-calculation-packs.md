@@ -2,12 +2,6 @@ Population calculation packs provide the parameters that Realistic Population 2 
 
 ![Population pack options panel screenshot](images/PopPack.png)
 
-### Fixed population
-Selecting this option will ignore all area-based calculations, and allow you to specify a single, absolute, figure for all buildings of that type (enter that figure in the 'Units' column).  This is used by default to assign a single household to all low-density residential housing, by using a fixed population of 1.
-
-![Population pack fixed population options panel screenshot](images/PopPackFixed.png)
-
-
 ### Empty building area (fixed and/or %)
 Two optional parameters that provide for 'empty space', which represents any building floorspace that is ignored for the purposes of calculating population.  This option makes it easier to implement real-world densities according to many publicly-available figures (for example, documents might described area per worker as something along the lines of '350m<sup>2</sup>plus 8.3m<sup>2</sup> per worker').
 
@@ -23,3 +17,11 @@ This is the area required for each unit (worker or household), after any empty s
 **Example**: if the population per unit is set to 50m<sup>2</sup> and the floor area is 210m<sup>2</sup>, then four population units (total 200m<sup>2</sup>) will be allocated (and the remaining 10m<sup>2</sup> will be ignored).
 
 By default, this allocation of population to floor space is done individually **per floor**.  However, if the option for **multi-floor units** is set, then the population calculation will be done on the **total amount of floor space for the building**, ignoring the per-floor breakdown.  This is usually best reserved for buildings with comparatively large per-unit area requirements relative to their footprint.
+
+
+### Fixed population
+
+![Population pack fixed population options panel screenshot](images/PopPackFixed.png)
+
+Selecting this option will ignore all area-based calculations, and allow you to specify a single, absolute, figure for all buildings of that type (enter that figure in the 'Units' column).  This is used by default to assign a single household to all low-density residential housing, by using a fixed population of 1.
+
