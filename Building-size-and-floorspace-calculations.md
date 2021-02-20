@@ -38,4 +38,4 @@ In fact, only segments 1, 2, 6, 7, 11, 12, 16 and 17 extend to the 12th floor an
 
 To a total of 120 square meters per floor.  After an additional 11 floors are added, the top of these segments is reached (at 70 meters); and that's it for this building.
 
-We have calculated a total of 22 floors for this building, some smaller than others, as you would expect from the building’s shape.
+We have calculated a total of 22 floors for this building, some smaller than others, as you would expect from the building’s shape.  Our total building floor area is (11 floors of 320m<sup>2</sup> + 11 floors of 120m<sup>2</sup>) = 4,840m<sup>2</sup>.
