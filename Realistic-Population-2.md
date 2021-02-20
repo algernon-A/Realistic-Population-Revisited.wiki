@@ -8,3 +8,6 @@ Realistic Population 2 is the latest generation of the series of mods that began
 * **Pollution**, **noise**, **mail**, and **industrial/office production** values are also now [all customizable](Consumption-and-production).
 * The [legacy calculation method](Legacy-calculations) is still available for backwards-compatibility.
 
+### Modding info
+* This mod uses [Harmony 2.0](https://github.com/pardeike/Harmony) (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to apply multiple Harmony patches.  Refer to the mod's source for more information.
+
