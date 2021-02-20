@@ -13,7 +13,9 @@ Two optional parameters that provide for 'empty space', which represents any bui
 
 Any empty area is first subtracted from the calculated area of the first occupied floor.  If there is any empty area left over to allocate (i.e. the specified empty area is greater than the calculated first floor area), the remainder is carried over to deduct from the second occupied floor area (and so on, applying against each floor in order until the required total empty space is allocated).
 
-Set this figure to zero to ignore.
+**NOTE**: If both figures are provided, then the percentage reduction will be applied *first* (so the percentage figure will always relate to the total gross floor area).
+
+Set either (or both) figures to zero to ignore.
 
 ### Area-per-unit calculations
 This is the area required for each unit (worker or household), after any empty space has been deducted.  There are no partial units (so for example, if an area calculation allows for 3.9 units, only 3 will be provided).
