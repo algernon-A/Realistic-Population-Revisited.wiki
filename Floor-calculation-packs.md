@@ -11,8 +11,10 @@ A floor calculation pack provides four figures that are used to calculate floor 
 
 ### Floor height example
 A building section has a height of 14.5 metres.  First floor minimum is set to 3 metres, first floor maximum to five metres, and floor height to 3 metres.
-The mod first looks at the first floor minimum height: the height of this building section (13m) is greater than the minimum (3m), so a first floor is added to this section.
-The mod then extends this first floor up to the set maximum height (5m), and sees if there is enough space left over for a second floor (an additional 3m is required for this).  The building is tall enough for this, so a second floor is created (we're now up to 8m of allocated building height).
-The mod then checks for a third floor (another 3m), and again there is still available space, so a third floor is created (now up to 11m).
-The mod then checks for a fourth floor - although there is still space (2m) left over from allocating up to the third floor, there isn't enough building height remaining (we need at least 3m to add another floor), so the number of floors for this building segment is left at three.
+1. The mod first looks at the first floor minimum height: the height of this building section (13m) is greater than the minimum (3m), so a first floor is added to this section.
+1. The mod then sees that there's enough space to extend this first floor up to the set maximum height (5m), so it does so.
+1. Next, the mod checks if there is enough space left over for a second floor (an additional 3m is required for this).  The building is tall enough for this, so a second floor is created (we're now up to 8m of allocated building height).
+1. The mod then checks for a third floor (another 3m), and again there is still available space, so a third floor is created (now up to 11m).
+1. The mod then checks for a fourth floor - although there is still space (2m) left over from allocating up to the third floor, there isn't enough building height remaining (we need at least 3m to add another floor), so the number of floors for this building segment is left at three.
+
 The mod then adds the area of this building section to each floor and moves on to the next section.
