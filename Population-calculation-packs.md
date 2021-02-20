@@ -20,4 +20,4 @@ This is the area required for each unit (worker or household), after any empty s
 
 **Example**: if the population per unit is set to 50m<sup>2</sup> and the floor area is 210m<sup>2</sup>, then four population units (total 200m<sup>2</sup>) will be allocated (and the remaining 10m<sup>2</sup> will be ignored).
 
-By default, this allocation of population to floor space is done individually **per floor**.  However, if the option for **multi-floor units** is set, then the population calculation will be done on the **total amount of floor space for the building**, ignoring the per-floor breakdown.
+By default, this allocation of population to floor space is done individually **per floor**.  However, if the option for **multi-floor units** is set, then the population calculation will be done on the **total amount of floor space for the building**, ignoring the per-floor breakdown.  This is usually best reserved for buildings with comparatively large per-unit area requirements relative to their footprint.
