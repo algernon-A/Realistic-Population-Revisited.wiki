@@ -17,11 +17,8 @@ Let’s start building floors. For example, looking at three random segments:
 So, at ground level, the area each segment contributes to the floor (schematically, in the 5x4 building grid) in square meters is:
 ```
 10,20,20,20,20
-
 10,20,20,20,20
-
 10,20,15,5,20
-
 10,20,15,5,20
 ```
 
@@ -32,13 +29,12 @@ However, when we reach the 12th floor, there is a change - we are now close to t
 
 In fact, only segments 1, 2, 6, 7, 11, 12, 16 and 17 extend to the 12th floor and beyond.  From now on, the floors are calculated with these numbers:
 
-`10,20,0,0,0
-
+```
 10,20,0,0,0
-
 10,20,0,0,0
-
-10,20,0,0,0`
+10,20,0,0,0
+10,20,0,0,0
+```
 
 To a total of 120 square meters per floor.  After an additional 11 floors are added, the top of these segments is reached (at 70 meters); and that's it for this building.
 
