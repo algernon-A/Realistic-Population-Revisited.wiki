@@ -14,6 +14,8 @@ Select this option to scale school employment, purchase costs, and maintenance c
 
 There are two scaling options that can be applied to each school category (elementary schools and high schools), based on the different models provided in the base game and the Green Cities DLC.  Elementary school scaling can be set to match either the Elementary School (base game) or to the Community School (Green Cities DLC), and high school scaling can be set to match either the High School (base game) or the Institute of Creative Arts (Green Cities DLC).
 
+The scaling figures to use by default can be overriden on a per-building basis using the individual building settings.
+
 When this option is disabled, school employment and cost figures will revert to the defaults for each school building asset.
 
 ### Default school capacity multiplier
