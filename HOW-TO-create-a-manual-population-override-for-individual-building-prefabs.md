@@ -5,7 +5,7 @@ For example, let's assume that we've got a nice set of small Georgian Philly tow
 
 And here they are in-game:
 
-[!Philly Georgians selected](images/PhillyGeorgians.png)
+![Philly Georgians selected](images/PhillyGeorgians.png)
 
 We can clearly see from this picture that this is a set of four rowhouses.  Each rowhouse supports one household; therefore, this asset should have a household count of four.  Simple!
 
