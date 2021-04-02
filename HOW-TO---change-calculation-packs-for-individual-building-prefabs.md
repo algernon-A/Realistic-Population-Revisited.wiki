@@ -9,19 +9,23 @@ In this case, a Cleveland Double - a building that fits two families (one upstai
 
 But you load your city, place/grow the building, and see this:
 ![Single household](images/ResLowInfoPanel.png)
+
 The Cleveland Double only has one houshold.  That's Realistic Population 2's default settings at work; **by default, all low-residential housing will have only one household per building**.  That's all well and good for detached suburban housing, but what about our Cleveland Double?  It should have *two* households, not one!
 
 Fortunately, Realistic Population 2 has a setting that does exactly that - the **"Duplex" calculation pack** will assign *two* households to each low-density residential building.  Great, let's use that - but we don't want to change the settings for other residential buildings (we're still quite happy with our detached suburban paradise/wasteland, thank you very much).  So, how can we apply it to these Cleveland Doubles, while leaving all our other residential buildings untouched?
 
-What we need to do here is **change the calculation pack** for the Cleveland Double.  To do this, we need to bring up the Realistic Population 2 building settings for that building.  Find the a copy of this building on the map and click on it to bring up the **building information panel**.  On the right of the panel you'll see a **button labelled "Realistic Population"** - press this to enter the settings panel for that building.
+What we need to do here is **change the calculation pack** for the Cleveland Double.  To do this, we need to bring up the Realistic Population 2 building settings for that building.  Find the a copy of this building on the map and click on it to bring up the **building information panel**.  On the right of the panel you'll see a **button labelled "Realistic Population"** - press this to enter the settings panel for that building:
+
 ![Realistic population button](images/InfoPanelButton.png)
 
 (Another way to get to the building settings is to press the Realistic Population 2 editor keycode (by default, it's **Alt-E**) and then select the building from the list on the left).
 
 Either way, you should now seethe Realistic Population 2 building settings panel with the correct building selected:
+
 ![Cleveland double building selected](images/SettingsClevlandDouble.png)
 
 If we look to the right of the settings panel, here we can see the calculations the mod is using for this building.  Above this is the "**Population density" dropdown menu**, which contains all the available calculation packs for this category of building (in this case, Residential).
+
 ![Population pack selection menu](images/PopPackMenu.png)
 
 **Change this selection to "Duplexes"**.  Note that when you do so, the calculations in the panel below change to reflect the selection.  In this case, the calculations are set to two households per building:
@@ -30,6 +34,7 @@ If we look to the right of the settings panel, here we can see the calculations 
 Note that at this point, the new settings have not been saved.  This is to allow you to preview calculations without having them affect your city until you're ready to apply the new calculations.
 
 To apply the new calculations, simply press "**Save and apply**":
+
 ![Save and apply](images/PackSAA.png)
 
 And there we go!  Our Cleveland Doubles will now have two households per building, not just one.
