@@ -22,7 +22,7 @@ What we need to do here is **change the calculation pack** for the Cleveland Dou
 
 Either way, you should now seethe Realistic Population 2 building settings panel with the correct building selected:
 
-![Cleveland double building selected](images/SettingsClevlandDouble.png)
+![Cleveland double building selected](images/SettingsClevelandDouble.png)
 
 If we look to the right of the settings panel, here we can see the calculations the mod is using for this building.  Above this is the "**Population density" dropdown menu**, which contains all the available calculation packs for this category of building (in this case, Residential).
 
