@@ -12,7 +12,7 @@ Realistic Population 2 is the latest generation of the series of mods that began
 * If you're coming from the vanilla game, you might see some [different demand patterns](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Impacts-on-demand) than you're used to.
 
 ### Quick How-To guides
-* HOW TO (and an example of why) to [change calculation packs for individual building prefabs](HOW-TO---change-calculation-packs-for-individual-building-prefabs)
+* HOW TO (and an example of why) [change calculation packs for individual building prefabs](HOW-TO---change-calculation-packs-for-individual-building-prefabs)
 * HOW TO (and an example of why) [create a manual population override for individual building prefabs](HOW-TO-create-a-manual-population-override-for-individual-building-prefabs)
 
 ### Modding info
