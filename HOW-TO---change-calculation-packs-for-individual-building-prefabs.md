@@ -8,6 +8,7 @@ But let's say that you have a nice low-density residential building model for yo
 In this case, a Cleveland Double - a building that fits two families (one upstairs and one downstairs).
 
 But you load your city, place/grow the building, and see this:
+![Single household](images/ResLowInfoPanel.png)
 
 The Cleveland Double only has one houshold.  That's Realistic Population 2's default settings at work; **by default, all low-residential housing will have only one household per building**.  That's all well and good for detached suburban housing, but what about our Cleveland Double?  It should have *two* households, not one!
 
