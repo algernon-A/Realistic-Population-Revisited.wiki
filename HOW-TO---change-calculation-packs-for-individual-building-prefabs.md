@@ -39,5 +39,6 @@ To apply the new calculations, simply press "**Save and apply**":
 
 And there we go!  Our Cleveland Doubles will now have two households per building, not just one.
 
+It's a good idea to **save your game at this point** to make sure that the existing buildings on the map are saved with the new population figures.  If you exit without saving, all your existing Cleveland Doubles will retain the old number of households when you reload (household counts are **NOT** automatically reset on load, as a safety mechanism).  If this happens, simply bring up the Realistic Population 2 building settings for that building (as above) and press 'Save and apply' again; this will update all the existing instances of that building to the new settings.  Again, make sure you **save your game at this point** to keep those new settings, otherwise you're back to square one!
 
 
