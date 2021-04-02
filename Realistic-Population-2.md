@@ -8,6 +8,9 @@ Realistic Population 2 is the latest generation of the series of mods that began
 * **Pollution**, **noise**, **mail**, and **industrial/office production** values are also now [all customizable](Consumption-and-production).
 * The [legacy calculation method](Legacy-calculations) is still available for backwards-compatibility.
 
+### Notes for new users
+* If you're coming from the vanilla game, you might see some [different demand patterns](https://github.com/algernon-A/Realistic-Population-Revisited/wiki/Impacts-on-demand) than you're used to.
+
 ### Quick How-To guides
 * [HOW TO change calculation packs for individual building prefabs](HOW-TO---change-calculation-packs-for-individual-building-prefabs)
 * [HOW TO create a manual population override for individual building prefabs](HOW-TO-create-a-manual-population-override-for-individual-building-prefabs)
