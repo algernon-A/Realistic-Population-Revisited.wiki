@@ -14,7 +14,7 @@ Realistic Population Revisited is a mod for Cities: Skylines, and is published o
 ### Mod background
 Realistic Population Revisited is the official continuation of Whitefang Greytail's (now deprecated) Realistic Population and Consumption mod (which has, for many years, been a staple mod of players looking for a more realistic simulation and gameplay experience).
 
-In turn turn, Realistic Population and Consumption started as a fork of Kundun's PopBalanceMod.
+In turn, Realistic Population and Consumption started as a fork of Kundun's PopBalanceMod.
 
 ### This wiki
 This wiki is currently under initial development.
