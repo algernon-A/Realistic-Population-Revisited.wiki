@@ -10,9 +10,12 @@ The following values are changeable and editable independently for each building
 * Pollution (ground pollution)
 * Noise (noise pollution)
 * Mail generation
-* Production rates for goods (for industry buildings) and business services (for offices)
 * Wealth (for calculating city tax revenue)
 
 Figures provided are per-household for residential buildings, or per-worker for all other buildings.
 
-![Consumption panel options panel screenshot](images/Consumption.png)
+![Residential consumption panel options panel screenshot](images/ResidentialConsumption.png)
+
+![Commercial consumption panel options panel screenshot](images/CommercialConsumption.png)
+
+![Office consumption panel options panel screenshot](images/OfficeConsumption.png)
