@@ -12,7 +12,7 @@ The following values are changeable and editable independently for each building
 * Mail generation
 * Wealth (for calculating city tax revenue)
 
-Figures provided are per-household for residential buildings, or per-worker for all other buildings.
+These amounts are per-building production multipliers, which feed into the base game's consumption and pollution calculations - as such, normal game effects (such as district policies) will have their normal relative effect on these amounts.
 
 ![Residential consumption panel options panel screenshot](images/ResidentialConsumption.png)
 
