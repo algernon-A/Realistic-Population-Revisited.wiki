@@ -13,3 +13,5 @@ In these menus, the mod's default pack will always be appended with '(Default)' 
 ![Default office calculation pack selection options panel screenshot](images/OfficeDefaults.png)
 
 ![Default industrial calculation pack selection options panel screenshot](images/IndustrialDefaults.png)
+
+![Default school calculation pack selection options panel screenshot](images/SchoolDefaults.png)
