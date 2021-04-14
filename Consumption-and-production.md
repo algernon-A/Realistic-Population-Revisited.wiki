@@ -19,3 +19,5 @@ These amounts are per-building production multipliers, which feed into the base 
 ![Commercial consumption panel options panel screenshot](images/CommercialConsumption.png)
 
 ![Office consumption panel options panel screenshot](images/OfficeConsumption.png)
+
+![Industrial consumption panel options panel screenshot](images/IndustrialConsumption.png)
