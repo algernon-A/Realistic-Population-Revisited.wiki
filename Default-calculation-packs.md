@@ -6,8 +6,10 @@ The default floor and/or population calculation packs for each building service 
 
 In these menus, the mod's default pack will always be appended with '(Default)' for easy reference.
 
-![Default commercial calculation pack selection options panel screenshot](images/CalculationsResidentialDefaults.png)
+![Default residential calculation pack selection options panel screenshot](images/ResidentialDefaults.png)
 
-![Default commercial calculation pack selection options panel screenshot](images/CalculationsCommercialDefaults.png)
+![Default commercial calculation pack selection options panel screenshot](images/CommercialDefaults.png)
 
-![Default commercial calculation pack selection options panel screenshot](images/CalculationsOfficeDefaults.png)
+![Default office calculation pack selection options panel screenshot](images/OfficeDefaults.png)
+
+![Default industrial calculation pack selection options panel screenshot](images/IndustrialDefaults.png)
