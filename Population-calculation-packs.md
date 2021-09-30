@@ -3,7 +3,7 @@ Population calculation packs provide the parameters that Realistic Population 2 
 ![Population pack options panel screenshot](images/PopPack.png)
 
 ### Empty building area (fixed and/or %)
-Two optional parameters that provide for 'empty space', which represents any building floorspace that is ignored for the purposes of calculating population.  This option makes it easier to implement real-world densities according to many publicly-available figures (for example, documents might described area per worker as something along the lines of '350m<sup>2</sup> plus 8.3m<sup>2</sup> per worker', or 'NFA is 60% of GFA').
+Two optional parameters that provide for 'empty space', which represents any building floorspace that is ignored for the purposes of calculating population.  This option makes it easier to implement real-world densities according to many publicly-available figures (for example, documents might describe the area per worker as something along the lines of '350m<sup>2</sup> plus 8.3m<sup>2</sup> per worker', or 'NFA is 60% of GFA').
 
 Any empty area is first subtracted from the calculated area of the first occupied floor.  If there is any empty area left over to allocate (i.e. the specified empty area is greater than the calculated first floor area), the remainder is carried over to deduct from the second occupied floor area (and so on, applying against each floor in order until the required total empty space is allocated).
 
