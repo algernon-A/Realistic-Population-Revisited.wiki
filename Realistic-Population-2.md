@@ -18,7 +18,7 @@ Due to the significant changes to the base game, this mod is best used for **new
 ### Using vanilla game unlocking progression
 This mod is best used alongside the 'unlock all' game option to allow a more natural and realistic progression of city development.
 
-This mod **can ** be used with the vanilla game's unlocking progression, but there may be some mismatch as the game unlocking progression has a 'game tutorial' (instead of realism) focus.
+This mod **can** be used with the vanilla game's unlocking progression, but there may be some mismatch as the game unlocking progression has a 'game tutorial' (instead of realism) focus.
 
 The biggest issue many people face when using this mod with the vanilla game unlocking progression is the use of space in the early stages of the game, as the average city density when starting out with this mod will be lower than in the base game.  It's still quite possible to work within these restrictions (even without the assistance of other mods) - simple techniques such as zoning residential blocks in small indivdidual parcels to force the growth of smaller-footprint detached housing can help (and also makes for development and growth patterns that better mimic the history of many real-life cities).  If you're using the Building Themes mod, custom building themes can also be used to limit early building yard size without the need for manual intervention. 
 
