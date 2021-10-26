@@ -25,8 +25,8 @@ The biggest issue many people face when using this mod with the vanilla game unl
 It's also recommended to hold off zoning much high-density until after you've got some decent transportation infrastructure in place (typically unlocked later in the game than the high-density zoning itself).
 
 ### Quick How-To guides
-* HOW TO (and an example of why you would want to) [change calculation packs for individual building prefabs](HOW-TO---change-calculation-packs-for-individual-building-prefabs)
-* HOW TO (and an example of why you would want to) [create a manual population override for individual building prefabs](HOW-TO-create-a-manual-population-override-for-individual-building-prefabs)
+* **HOW TO** (and an example of why you would want to) [**change calculation packs for individual building prefabs**](HOW-TO---change-calculation-packs-for-individual-building-prefabs)
+* **HOW TO** (and an example of why you would want to) [**create a manual population override for individual building prefabs**](HOW-TO-create-a-manual-population-override-for-individual-building-prefabs)
 
 ### Modding info
 * This mod uses [Harmony 2.0](https://github.com/pardeike/Harmony) (via boformer's [CitiesHarmony](https://github.com/boformer/CitiesHarmony)) to apply multiple Harmony patches.  Refer to the mod's source for more information.
