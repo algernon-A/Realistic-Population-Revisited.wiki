@@ -21,7 +21,9 @@ Commercial demand in the game basically increases linearly with population, so d
 
 Again, note the changed capacities and balance with this mod - as with industry, you'll typically need fewer commercial buildings for a given population than in the vanilla game, and individual buildings will tend to 'soak up' more commercial demand than you might be used to.
 
-Note also that even the base game's commercial demand is not well-balanced, and it's generally good to have the commercial demand bar around 50% full most of the time.  **DON'T** try to have the commercial demand bar fully empty; you'll just end up building more commercial buildings than your city can handle.
+An important factor to remember is that the game's "commercial" demand is really demand for "**leisure**"; commercial demand is equally met by building leisure buildings, such as parks (including Parklife park areas).  Giving your citizens plenty of options for leisure other than going shopping can help significantly with balancing commercial demand.
+
+Note also that even the base game's commercial demand is not well-balanced, and it's generally good to have the commercial demand bar around 50% full most of the time.  **DON'T** try to drive the commercial demand bar down to zero solely through commercial buildings; you'll just end up building more commercial buildings than your city can handle.  Make sure you build plenty of parks and other leisure options as well to help 'soak up' the commercial demand.
 
 **Note that the issue of the game displaying commercial demand well above what the city can actually handle is a base-game issue**, and not something introduced by this mod (although the changed commercial capacities implemented by this mod can certainly magnify the issues).
 
