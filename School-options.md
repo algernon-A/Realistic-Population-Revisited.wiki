@@ -6,7 +6,7 @@ Some additional configuration options are also available for schools, accessable
 
 ![Population pack school options panel screenshot](images/Schools.png)
 
-### Enable realistic student capacities
+### Enable realistic student capacities - requires restart
 If this option is selected, the mod's school capacity calculations will be enabled.  Disable this option to restore base game behavior.
 
 ### Enable realistic school properties (jobs, costs) - requires restart
