@@ -1,7 +1,7 @@
 While Realistic Population 2 comes with many different population calculation options that you can choose between, sometimes it's just easier to skip the calculations and go stratight to the answer.  If we already know exactly how many households or workers a given building can support, then no need to bother with calculations - you can enter that figure directly as a manual override.
 
 For example, let's assume that we've got a nice set of small Georgian Philly townhouses from the workshop:
-![Small Georgian Philly Rowhouses](https://steamuserimages-a.akamaihd.net/ugc/921427707931011780/AC9E1C26C117B5FF474BA55167719DB07840D80D/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true)
+![Small Georgian Philly Rowhouses](https://steamuserimages-a.akamaihd.net/ugc/921427707931011780/AC9E1C26C117B5FF474BA55167719DB07840D80D/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true) - note that while this is a residential asset, the exact same process works for any employment building or (if you're using the mods' custom school calculations) school.
 
 And here they are in-game:
 
