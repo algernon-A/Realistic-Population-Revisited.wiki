@@ -1,3 +1,5 @@
+#Realistic Population 2#
+
 Realistic Population 2 is the latest generation of the series of mods that began with Kundnan's PopBalanceMod, though Whitefang Greytail's Realistic Population and Consumption mod, to Realistic Population Revisited.  Specifically, Realistic Population 2 is the 2.0 branch of Realistic Population Revisited.
 
 ### Key new features
