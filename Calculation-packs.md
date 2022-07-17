@@ -1,5 +1,3 @@
-**This page is for Realistic Population 2, currently in testing.  It does not apply to Realistic Population Revisited versions 1.x**
-
 When determining the population of a building, Realistic Population 2 does two sets of calculations:
 1.  The physical size of the building's model is used to to [calculate the building's floorspace](Building-size-and-floorspace-calculations).
 1.  This floorspace is then used to assign a population (households, workplaces, or students).
