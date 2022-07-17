@@ -1,5 +1,3 @@
-**This page is for Realistic Population 2, currently in testing.  It does not apply to Realistic Population Revisited versions 1.x**
-
 Realistic Population 2 bases its calculation of realistic population values based on the physical sizes of building models.  Note that this is based the size of the **builing **itself - NOT the size of the **lot** the building is situated on.  For example, a typical house in the game may be situated on a 4x4 (32m x 32m) lot - however, the mod would only base its calculations on the building itself, which could be much smaller than the lot size.
 
 To calculate the size of a building, Realistic Population 2 takes the footprint of the physical building model, and divides it into 256 segments (in a 16x16 grid).  It then calculates the maximum height of the building (in metres) within each segment, and then works out how many building floors (stories) will fit into that height.  Finally, the mod then allocates floors within the building, starting from the base up; each floor's area is the sum of the areas of all the segments whose maximum heights can accomodate that floor level.
