@@ -16,14 +16,6 @@ This is a **Postfix** patch with standard priority.
 
 It is always applied when the mod is running and toggles the Realistic Population building info panel button visibility (showing it when schools are selected and hiding it otherwise).
 
-# CommonBuildingAI
-### CommonBuildingAI.HandleCrime
-_ushort buildingID, ref Building data, int crimeAccumulation, int citizenCount_
-
-This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
-
-It is always applied when the mod is running and implements the mod's crime accumultion settings.
-
 # CommercialBuildingAI
 ### CommercialBuildingAI.CalculateProductionCapacity
 _ItemClass.Level level, Randomizer r, int width, int length_
@@ -70,7 +62,22 @@ This is a **Transpiler**.
 
 It is always applied when the mod is running and implements the mod's inventory re-order maximum.
 
+# CommonBuildingAI
+### CommonBuildingAI.HandleCrime
+_ushort buildingID, ref Building data, int crimeAccumulation, int citizenCount_
+
+This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
+
+It is always applied when the mod is running and implements the mod's crime accumultion settings.
+
 # IndustrialBuildingAI
+### IndustrialBuildingAI.CalculateProductionCapacity
+_ItemClass.Level level, Randomizer r, int width, int length_
+
+This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
+
+It is always applied when the mod is running and implements the mod's production capacity settings.
+
 ### IndustrialBuildingAI.CalculateWorkplaceCount
 _ItemClass.Level level, Randomizer r, int width, int length, out int level0, out int level1, out int level2, out int level3_
 
@@ -92,14 +99,14 @@ This is a **Prefix** patch with standard priority that **preempts** the original
 
 It is always applied when the mod is running and implements the mod's pollution settings.
 
-### IndustrialBuildingAI.CalculateProductionCapacity
+# IndustrialExtractorAI
+### IndustrialExtractorAI.CalculateProductionCapacity
 _ItemClass.Level level, Randomizer r, int width, int length_
 
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implements the mod's production capacity settings.
 
-# IndustrialExtractorAI
 ### IndustrialExtractorAI.CalculateWorkplaceCount
 _ItemClass.Level level, Randomizer r, int width, int length, out int level0, out int level1, out int level2, out int level3_
 
@@ -120,13 +127,6 @@ _ItemClass.Level level, int productionRate, DistrictPolicies.CityPlanning cityPl
 This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
 
 It is always applied when the mod is running and implements the mod's pollution settings.
-
-### IndustrialExtractorAI.CalculateProductionCapacity
-_ItemClass.Level level, Randomizer r, int width, int length_
-
-This is a **Prefix** patch with standard priority that **preempts** the original method (returns **false** from the Prefix method).
-
-It is always applied when the mod is running and implements the mod's production capacity settings.
 
 # OfficeBuildingAI
 ### OfficeBuildingAI.CalculateProductionCapacity
@@ -164,7 +164,6 @@ This is a **Postfix** patch with standard priority.
 
 It is always applied when the mod is running to implement any reductions in homecounts when a building upgrades.
 
-
 # ResidentialBuildingAI
 ### ResidentialBuildingAI.CalculateHomeCount
 _ItemClass.Level level, Randomizer r, int width, int length_
@@ -189,7 +188,6 @@ It is always applied when the mod is running and implements the mod's pollution 
 
 #SchoolAI
 ###SchoolAI.StudentCount getter
-
 This is a **Prefix** patch with standard priority that **may or may not preempt** the original method (can return either **true** or **false** from the Prefix method).
 
 It is always applied when the mod is running and implements the mod's custom school student population settings if enabled (in which case the patch returns **false**, pre-empting the original method).  If the mod's custom school settings are not applied to this school prefab, the patch will do nothing and return **true**, handling control over to the original method.
